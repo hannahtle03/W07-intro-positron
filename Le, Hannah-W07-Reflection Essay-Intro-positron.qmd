@@ -1,0 +1,69 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Hannah Le"
+date: "`r format(Sys.time())`"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    toc-expand: true
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+    code-fold: true
+    code-tools: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Introduction
+
+This reflection summarizes what I learned about Positron, artificial intelligence tools, and GitHub Copilot.
+
+::: callout-note
+## Purpose
+
+The purpose of this report is to reflect on my experience learning Positron and its AI features.
+:::
+
+# Prompt 1: Installing Positron
+
+> Download and install Positron. Follow the videos in Step 1 and Step 3.
+
+I successfully downloaded and installed Positron. After following the tutorial videos, I became familiar with the interface, project structure, and how to create and edit Quarto documents within Positron.
+
+![](images/positron%20.png)
+
+# Prompt 2: Positron vs. RStudio
+
+> Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+I like that Positron has a modern interface and built-in AI features. The editor feels more responsive, and the layout is easy to customize. Compared with RStudio, Positron makes it easier to work with different programming languages and AI-assisted coding in one environment.
+
+::: callout-tip
+## Observation
+
+Positron combines coding, documentation, and AI tools into one workspace.
+:::
+
+# Prompt 3: AI in Positron
+
+> Describe the various ways you can use AI inside Positron.
+
+Positron supports several AI tools that help with coding, debugging, explanations, documentation, and code suggestions. Some AI assistants are free, while others require subscriptions. AI can also explain errors, generate code, and help users learn programming concepts.
+
+# Prompt 4: AI Tools
+
+> Which AI tools have you installed or set up? Which ones were beneficial?
+
+I explored GitHub Copilot because it is free for students with a GitHub Education account. I also learned that Positron supports other AI assistants depending on the user's subscription and setup. GitHub Copilot was the most useful because it suggested code, completed functions, and helped explain programming concepts.
+
+# Prompt 5: GitHub Copilot
+
+> Apply for GitHub Copilot Education. Include a screenshot.
+
+![](images/free github.png)
+
+GitHub Copilot was helpful because it generated code suggestions while I typed. It also explained unfamiliar functions and reduced the amount of repetitive coding. However, I learned that it is important to review AI-generated code instead of accepting every suggestion automatically.
